@@ -1,5 +1,5 @@
 name: Hello World Workflow
-
+# This is a simple GitHub Actions workflow that prints a hello message,
 on:
   push:
     branches: [main, develop]
